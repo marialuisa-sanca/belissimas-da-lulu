@@ -1,2 +1,2 @@
-# belissimas-da-lulu
+# Bissibê
 loja virtual de moda feminina desenvolvida como projetos de estudo em Analise e Desenvolvimentos de Sistemas 
